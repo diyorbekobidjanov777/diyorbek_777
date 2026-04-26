@@ -224,6 +224,158 @@
     box-shadow: 0 0 20px #ECD774;
 }
 
+
+.requierments {
+    width: 100%;
+    height: 88vh;
+    color: #fff;
+    text-align: center;
+    padding: 40px 20px;
+    position: relative;
+    overflow: hidden;
+
+    background: radial-gradient(circle at 50% 40%, rgba(0,255,200,0.25), transparent 40%),
+                radial-gradient(circle at 60% 60%, rgba(0,200,255,0.15), transparent 50%),
+                #0B0D0F;
+}
+
+.requierments h1 {
+    font-size: 50px;
+    margin-bottom: 100px;
+}
+
+.req-items {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    flex-wrap: wrap;
+}
+
+.tt{
+    height: 10vh;
+}
+
+.qq{
+    margin-top: 8px;
+}
+
+.pp{
+    margin-bottom: 25%;
+}
+
+.req-item {
+    width: 180px;
+    text-align: center;
+}   
+
+.req-item img {
+    width: 70px;
+    margin-bottom: 20px;
+    filter: brightness(1.2);
+}
+
+.req-item p {
+    font-size: 18px;
+    color: #cfcfcf;
+}
+
+.btnn{
+    display: inline-block;
+    padding: 10px 40px;
+    border-radius: 15px;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    color: #111;
+    cursor: pointer;
+    border: none;
+    overflow: hidden;
+
+    background: linear-gradient(135deg, #FFD700, #FFF3A3);
+    
+    box-shadow:
+        0 8px 25px rgba(255, 215, 0, 0.35),
+        inset 0 1px 0 rgba(255,255,255,0.6),
+        inset 0 -2px 5px rgba(0,0,0,0.15);
+
+    transition: all 0.35s ease;
+}
+
+.btnn:hover{
+    transform: translateY(-4px) scale(1.03);
+
+    box-shadow:
+        0 15px 40px rgba(255, 215, 0, 0.6),
+        0 0 25px rgba(255, 215, 0, 0.4),
+        inset 0 1px 0 rgba(255,255,255,0.8);
+}
+
+.btnn:active {
+    transform: scale(0.95);
+}
+
+.btn::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -120%;
+    width: 100%;
+    height: 100%;
+
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,0.8),
+        transparent
+    );
+
+    transition: 0.6s;
+}
+
+.btnn:hover::before{
+    left: 120%;
+}
+
+.btn::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -120%;
+    width: 100%;
+    height: 100%;
+
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,0.8),
+        transparent
+    );
+
+    transition: 0.6s;
+}
+
+.btn:hover::before {
+    left: 120%;
+}
+
+.btn::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 40px;
+    border: 1px solid rgba(255,255,255,0.3);
+    pointer-events: none;
+}
+
+/* car styling */
+.req-car {
+    position: absolute;
+    bottom: 0;
+    left: 23%;
+    transform: translateX(-50%);
+    width: 700px;
+}
+
 /* RESPONSIVE */
 @media (max-width: 1200px){
     .navbar, .page{
