@@ -121,6 +121,7 @@
     justify-content: center;
     flex-wrap: wrap;
     background-color: #0A0A09;
+    padding: 20px;
 }
 
 .txt{
@@ -158,9 +159,6 @@
     border-radius: 15px;
     margin-top: 10px;
 }
-
-
-
 
 
 .card:hover{
