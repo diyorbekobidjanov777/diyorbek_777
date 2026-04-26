@@ -312,11 +312,11 @@
         inset 0 1px 0 rgba(255,255,255,0.8);
 }
 
-.btnn:active {
+.btnn:active{
     transform: scale(0.95);
 }
 
-.btn::before {
+.btn::before{
     content: "";
     position: absolute;
     top: 0;
@@ -338,7 +338,7 @@
     left: 120%;
 }
 
-.btn::before {
+.btn::before{
     content: "";
     position: absolute;
     top: 0;
@@ -356,21 +356,19 @@
     transition: 0.6s;
 }
 
-.btn:hover::before {
+.btn:hover::before{
     left: 120%;
 }
 
-.btn::after {
+.btn::after{
     content: "";
     position: absolute;
     inset: 0;
     border-radius: 40px;
     border: 1px solid rgba(255,255,255,0.3);
-    pointer-events: none;
 }
 
-/* car styling */
-.req-car {
+.req-car{
     position: absolute;
     bottom: 0;
     left: 23%;
