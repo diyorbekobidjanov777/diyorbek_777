@@ -1,0 +1,174 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-decoration: none;
+}
+
+.navbar{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 200px;
+    font-size: 120%;    
+    align-items: center;
+    background-color: #0A0A09;
+}
+
+.navbar>a{
+    color: aliceblue;
+}
+
+.logo{
+    width: 7%;
+}
+
+.navbar>a:hover{
+    color: aqua;
+}
+
+.gold{
+    color: rgb(186, 173, 102);
+}
+
+.page{
+    width: 100%;
+    height: 87.5vh;
+    color: aliceblue;
+    background-color: #0B0D0F;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 200px;
+    gap: 10%;
+    background: radial-gradient(circle at 73% 55%, rgba(0, 255, 200, 0.4), 
+    transparent 30%),
+    radial-gradient(circle at 75% 70%, rgba(0, 200, 255, 0.2), transparent 40%),#0B0D0F;
+}
+
+.page1{
+    width: 50%;
+}
+
+.page1 h1{
+    font-size: 65px;
+    white-space: nowrap;
+}
+
+.page1 p{
+    font-size: 30px;
+    color: #cfcfcf;
+    line-height: 200%;
+}
+
+.car-wrapper{
+    width: 50%;
+    display: flex;
+    justify-content: center;
+}
+
+.bmwm8{
+    width: 150%;
+    transform: translateY(77px);
+}
+
+.btn{
+    width: 200px;
+    position: relative;
+    padding: 14px 35px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #0A0A09;
+    cursor: pointer;
+    background: linear-gradient(90deg, #DBB500, #FFF2A6);
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.btn:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(219, 181, 0, 0.5);
+}
+
+.btn:active{
+    transform: scale(0.95);
+}
+
+.btn::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(120deg, transparent, rgba(255,255,255,0.6), transparent);
+    transition: 0.5s;
+}
+
+.btn:hover::before{
+    left: 100%;
+}
+
+.cards{
+    width: 25%;
+    height: 70vh;
+    background-color: #0B0D0F;
+    color: #cfcfcf;
+    border-radius: 15px;
+}
+
+.txt{
+    text-align: center;
+    padding: 12px;
+    font-size: 50px;
+}
+
+.dd{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 12px;
+}
+
+
+
+/* RESPONSIVE */
+@media (max-width: 1200px){
+    .navbar, .page{
+        padding: 20px 100px;
+        display: grid;
+        gap: 20px;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .logo{
+        width: 70%;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 900px){
+    .page{
+        flex-direction: column;
+        text-align: center;
+        height: auto;
+        padding: 50px 30px;
+    }
+
+    .page1, .car-wrapper{
+        width: 100%;
+    }
+
+    .page1 h1{
+        font-size: 40px;
+    }
+
+    .bmwm8{
+        margin-top: 30px;
+    }
+}
