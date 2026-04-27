@@ -536,9 +536,13 @@ select{
 }
 
 .zz{
-    height: 8vh;
+    height: 9vh;
     display: flex;
     gap: 20px;
+}
+
+.zzd{
+    height: 8vh;
 }
 .ddd>a{
     color: white;
@@ -566,7 +570,10 @@ select{
     color: white;
 }
 
-
+.ddd a{
+    color: white;
+    text-decoration: none;
+}
 
 @media (max-width: 600px){
 
