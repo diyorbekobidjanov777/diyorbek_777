@@ -566,39 +566,128 @@ select{
     color: white;
 }
 
-/* RESPONSIVE */
-@media (max-width: 1200px){
-    .navbar, .page{
-        padding: 20px 100px;
-        display: grid;
-        gap: 20px;
-        text-align: center;
-        justify-content: center;
+
+
+@media (max-width: 600px){
+
+    .navbar{
+        padding: 15px 20px;
+        font-size: 14px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
     }
 
     .logo{
-        width: 70%;
-        margin: 0 auto;
+        width: 120px;
     }
-}
 
-@media (max-width: 900px){
     .page{
         flex-direction: column;
-        text-align: center;
+        padding: 40px 20px;
         height: auto;
-        padding: 50px 30px;
+        text-align: center;
     }
 
-    .page1, .car-wrapper{
+    .page1{
         width: 100%;
     }
 
     .page1 h1{
-        font-size: 40px;
+        font-size: 32px;
+        white-space: normal;
+    }
+
+    .page1 p{
+        font-size: 18px;
+    }
+
+    .car-wrapper{
+        width: 100%;
     }
 
     .bmwm8{
-        margin-top: 30px;
+        width: 100%;
+        transform: none;
+    }
+
+    .btn{
+        width: 100%;
+    }
+
+    /* CARDS */
+    .cards{
+        gap: 30px;
+    }
+
+    .card{
+        width: 100%;
+        max-width: 350px;
+    }
+
+    /* REQUIREMENTS */
+    .requierments{
+        height: auto;
+        padding: 40px 20px;
+    }
+
+    .req-items{
+        gap: 30px;
+    }
+
+    .req-item{
+        width: 120px;
+        font-size: 20px;
+    }
+
+    .req-item p{
+        font-size: 14px;
+    }
+
+    .req-car{
+        display: none;
+    }
+
+    /* FORM */
+    .rent-box{
+        width: 100%;
+        padding: 25px 20px;
+    }
+
+    .row{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .row select{
+        width: 100%;
+    }
+
+    .btdd{
+        width: 100%;
+    }
+
+    /* FOOTER */
+    .gg{
+        flex-direction: column;
+        height: auto;
+        padding: 30px 20px;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .pgp{
+        width: 100%;
+    }
+
+    .endpage{
+        height: auto;
+        padding: 40px 20px;
+        background-size: cover;
+    }
+
+    .endimgs{
+        flex-direction: column;
+        gap: 20px;
     }
 }
